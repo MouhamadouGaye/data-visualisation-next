@@ -1,0 +1,107 @@
+/* styles/globals.css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+.chart-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+/* globals.css */
+/*.heading {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 32px;
+  color: #333;
+}
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+} */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Default theme */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  --background: #0a0a0a;
+  /* --foreground: #ededed; */
+  --foreground: #ffffff6b;
+  --foreground2: #ffffff;
+  --border: #ffffff6b;
+  --bluedark: #000022;
+  --darkblueborder: #000022;
+  --title: #ffffffbc;
+  --logo: #ffffff;
+  --chartground: #8c8c8c2a;
+  --ground: #161515;
+}
+
+/* Light theme */
+[data-theme="light"] {
+  --background: #ffffff;
+  --foreground2: rgb(103, 103, 103);
+  --foreground: #171717;
+  --border: #ffffff;
+  --bluedark: #000022;
+  --darkblueborder: #000022a1;
+  --title: #171717;
+  --logo: #090909;
+  --chartground: #f6f2f2e8;
+  --ground: #ececec;
+}
+
+/* Example page-specific styles */
+.chart-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 32px;
+  color: var(--foreground); /* Use theme variable */
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

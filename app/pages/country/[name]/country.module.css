@@ -1,0 +1,144 @@
+.countryChart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background-color: gray;
+  color: white;
+  margin: 40px auto;
+  border: 7px solid sandybrown;
+  max-width: 800px;
+}
+.canvas {
+  background-color: white;
+  padding: 20px;
+}
+.titleh1 {
+  font-size: xx-large;
+  margin-bottom: 20px;
+  font-weight: 900;
+}
+
+@media (max-width: 650px) {
+  .countryChart {
+    width: 450px;
+    display: grid;
+    margin: 100px auto;
+    height: 750px;
+  }
+}
+
+/* Le premier graphique se trouve en haut 
+il affiche la population du pays cernerné */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: var(--title);
+}
+
+.description {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+
+.quickLinks {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.quickLinks .link {
+  margin: 0 15px;
+  /* color: #3498db; */
+  color: rgb(217, 162, 23);
+  text-decoration: none;
+  font-size: 1.1rem;
+  transition: color 0.3s ease-in-out;
+}
+
+.quickLinks .link:hover {
+  /* color: #2980b9; */
+  color: rgb(200, 147, 14);
+  color: #1d1d1d00;
+}
+
+.section {
+  margin-bottom: 80px;
+  padding: 0 200px;
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  /* color: #16a085; */
+  color: goldenrod;
+  text-align: center;
+}
+
+.section p {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.chartContainer {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.button {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  /* background-color: #16a085; */
+  background-color: goldenrod;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.button:hover {
+  /* background-color: #1abc9c; */
+  background-color: goldenrod;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #f4f4f4;
+  margin-top: 60px;
+}
+
+.footer .hedera {
+  display: inline-block;
+  margin-top: 10px;
+  color: #7f8c8d;
+  text-decoration: none;
+}
+
+.footer .hedera:hover {
+  /* color: #2ecc71; */
+  color: rgb(220, 168, 36);
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 0 20px;
+  }
+  .container {
+    margin: 0 auto;
+    padding: 20px;
+  }
+}

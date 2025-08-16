@@ -1,0 +1,70 @@
+/* General Footer Styles */
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-top: 1px solid #333;
+  color: var(--foreground2);
+  padding: 40px 20px;
+  text-align: center;
+  width: 100%;
+  bottom: 0px;
+
+  z-index: 3;
+  margin-top: 100px;
+}
+
+.menu ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 30px;
+  color: var(--foreground2);
+}
+
+.menu ul li h4 {
+  text-decoration: none;
+  color: var(--foreground2);
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.menu ul li a:hover {
+  color: #ff9800;
+}
+
+.social {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+  color: var(--foreground);
+}
+
+.social a {
+  font-size: 24px;
+  color: var(--foreground2);
+  transition: color 0.3s ease;
+}
+
+.social a:hover {
+  color: #ff9800;
+}
+
+.copyright {
+  font-size: 14px;
+  margin-top: 20px;
+  color: var(--foreground);
+}
+
+/* Responsive Styles */
+@media (max-width: 600px) {
+  .menu ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .social {
+    gap: 15px;
+  }
+}

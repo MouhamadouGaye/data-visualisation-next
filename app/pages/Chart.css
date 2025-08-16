@@ -1,0 +1,34 @@
+.chart-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  color: white;
+  place-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+.chart {
+  width: 400px;
+  background-color: var(--background);
+  border: 0.5px solid #000022;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid var(--darkblueborder);
+}
+@media (max-width: 1000px) {
+  .chart-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    animation-delay: 1s ease-in ease-out;
+    place-content: center;
+  }
+}
+
+@media (max-width: 800px) {
+  .chart-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    animation-delay: 1s ease-in ease-out;
+    place-content: center;
+  }
+}

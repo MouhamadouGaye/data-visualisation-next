@@ -1,0 +1,119 @@
+/* components/SearchBar.module.css */
+
+/* .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.input {
+  padding: 12px;
+  width: 300px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input:focus {
+  border-color: #0070f3;
+  box-shadow: 0 0 10px rgba(0, 118, 255, 0.2);
+  outline: none;
+}
+
+.results {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  width: 100%;
+  max-width: 300px;
+}
+
+.resultItem {
+  background: #f9f9f9;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.resultItem:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.resultLink {
+  color: #0070f3;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.resultLink:hover {
+  text-decoration: underline;
+} */
+
+/* components/SearchBar.module.css */
+
+/* Keep all previous styles */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.input {
+  padding: 12px;
+  width: 300px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+  color: #000000;
+}
+
+.input:focus {
+  border-color: #0070f3;
+  box-shadow: 0 0 10px rgba(0, 118, 255, 0.2);
+  outline: none;
+}
+
+.results {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  width: 100%;
+  max-width: 300px;
+  display: none; /* Hides the results by default */
+}
+
+.results.show {
+  display: block; /* Show results when user starts typing */
+  height: 300px;
+  overflow-y: scroll;
+}
+
+.resultItem {
+  background: #f9f9f9;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.resultItem:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.resultLink {
+  color: #0070f3;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.resultLink:hover {
+  text-decoration: underline;
+}

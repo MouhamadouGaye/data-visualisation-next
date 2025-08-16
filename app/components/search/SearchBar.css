@@ -1,0 +1,161 @@
+/*SearchBar.css*/
+/* .search-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.results {
+  margin-top: 20px;
+}
+
+.country-list {
+  list-style: none;
+  padding: 0;
+}
+
+.country-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.country-flag {
+  width: 30px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.country-name {
+  font-size: 18px;
+  color: #333;
+}
+
+.no-results {
+  color: red;
+  font-size: 16px;
+} */
+
+/* SearchBar.css */
+/* .search-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.results {
+  margin-top: 20px;
+}
+
+.country-list {
+  list-style: none;
+  padding: 0;
+}
+
+.country-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.country-flag {
+  width: 30px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.country-name {
+  font-size: 18px;
+  color: #333;
+}
+
+.no-results {
+  color: red;
+  font-size: 16px;
+} */
+
+/* SearchBar.css */
+.search-container {
+  margin-top: auto;
+  max-width: 600px;
+  padding: 20px;
+  position: relative; /*Set relative positioning for the container*/
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  color: #333;
+  border-radius: 5px;
+  font-size: 16px;
+  z-index: 1; /* Ensure the input stays above the results */
+}
+
+.results {
+  position: absolute; /* Make the results absolute so they overlap other content */
+
+  width: 100%;
+  background-color: white; /* Ensure results have a background */
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  max-height: 300px; /* Optional: set a max height for the results */
+  overflow-y: auto; /* Allow scrolling if results exceed max height */
+  z-index: 2; /* Ensure the results are on top of other content */
+}
+
+.country-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.country-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer; /* Add pointer cursor to make it interactive */
+}
+
+.country-item:hover {
+  background-color: #f1f1f1; /* Highlight the country on hover */
+}
+
+.country-flag {
+  width: 30px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.country-name {
+  font-size: 18px;
+  color: #333;
+}
+
+.no-results {
+  padding: 10px;
+  color: red;
+  font-size: 16px;
+}

@@ -1,0 +1,46 @@
+.countriesContainer {
+  width: 100%;
+  overflow: hidden;
+  background-color: #f4f4f4;
+  /* padding: 20px 0; */
+  border: 1px solid #ddd;
+  margin-top: 5px;
+  position: sticky;
+}
+
+.scroller {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  overflow: hidden;
+  position: relative;
+}
+
+.scrollingText {
+  display: inline-block;
+  white-space: nowrap;
+  padding-left: 100%; /* Push the text offscreen to start */
+  animation: scroll 100s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(100%); /* Start from right */
+  }
+  100% {
+    transform: translateX(-100%); /* End at left */
+  }
+}
+
+.country {
+  display: inline-block;
+  padding: 0 40px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.country:not(:last-child) {
+  border-right: 1px solid #ccc; /* Add separator between countries */
+}
